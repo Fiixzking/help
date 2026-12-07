@@ -1,0 +1,16 @@
+{
+  "name": "wa-status-bot",
+  "version": "1.0.0",
+  "description": "Bot WhatsApp untuk post gambar ke status dengan kualiti tinggi (tak pecah)",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "baileys": "^7.1.1",
+    "pino": "^10.4.0",
+    "qrcode-terminal": "^0.12.0",
+    "sharp": "^0.35.6"
+  }
+}

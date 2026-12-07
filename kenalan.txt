@@ -1,0 +1,3 @@
+# Senarai nombor yang boleh nampak status (satu nombor setiap baris, format antarabangsa tanpa +)
+# Contoh:
+# 60123456789
